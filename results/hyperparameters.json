@@ -1,0 +1,314 @@
+{
+  "CatBoost__K25_ablation": {
+    "K": 25,
+    "arm": "nocross",
+    "best_at_trial": 371,
+    "macro_mae": 0.13793837581524246,
+    "macro_r2_log": 0.5558831914845349,
+    "model": "CatBoost",
+    "n_trials": 500,
+    "params": {
+      "bagging_temperature": 6.312488030757322,
+      "bootstrap_type": "Bayesian",
+      "border_count": 39,
+      "colsample_bylevel": 0.7982996946334501,
+      "depth": 2,
+      "grow_policy": "SymmetricTree",
+      "iterations": 1700,
+      "l2_leaf_reg": 0.09105065143160383,
+      "leaf_estimation_iterations": 5,
+      "learning_rate": 0.03775803734228318,
+      "loss_function": "RMSE",
+      "min_data_in_leaf": 48,
+      "random_strength": 0.03162008254061084
+    }
+  },
+  "CatBoost__K45": {
+    "K": 45,
+    "arm": "main",
+    "best_at_trial": 452,
+    "macro_mae": 0.12463563942563774,
+    "macro_r2_log": 0.8159786660017809,
+    "model": "CatBoost",
+    "n_trials": 500,
+    "params": {
+      "bootstrap_type": "MVS",
+      "border_count": 73,
+      "colsample_bylevel": 0.9205259808979669,
+      "depth": 2,
+      "grow_policy": "Lossguide",
+      "iterations": 1500,
+      "l2_leaf_reg": 0.0018593343273041688,
+      "leaf_estimation_iterations": 9,
+      "learning_rate": 0.06023551777388031,
+      "loss_function": "RMSE",
+      "max_leaves": 54,
+      "min_data_in_leaf": 45,
+      "random_strength": 0.050173073505838904,
+      "subsample": 0.6808738687275473
+    }
+  },
+  "CatBoost__K45_ablation": {
+    "K": 45,
+    "arm": "nocross",
+    "best_at_trial": 374,
+    "macro_mae": 0.14281466939363366,
+    "macro_r2_log": 0.39130082293132207,
+    "model": "CatBoost",
+    "n_trials": 500,
+    "params": {
+      "bootstrap_type": "Bernoulli",
+      "border_count": 214,
+      "colsample_bylevel": 0.47207904428599895,
+      "depth": 2,
+      "grow_policy": "Depthwise",
+      "iterations": 2600,
+      "l2_leaf_reg": 2.551176252023466,
+      "leaf_estimation_iterations": 2,
+      "learning_rate": 0.052618603771576004,
+      "loss_function": "RMSE",
+      "min_data_in_leaf": 31,
+      "random_strength": 6.168946242971129,
+      "subsample": 0.7772557355720402
+    }
+  },
+  "Gaussian_Process__K25_ablation": {
+    "K": 25,
+    "arm": "nocross",
+    "best_at_trial": 344,
+    "macro_mae": 0.09448573546080132,
+    "macro_r2_log": 0.8295026479253084,
+    "model": "Gaussian Process",
+    "n_trials": 500,
+    "params": {
+      "alpha": 0.017182715466859105,
+      "ard": true,
+      "kernel": "matern15",
+      "length_scale": 148.08953857961006,
+      "with_white": false
+    }
+  },
+  "Gaussian_Process__K45": {
+    "K": 45,
+    "arm": "main",
+    "best_at_trial": 294,
+    "macro_mae": 0.09296740632508468,
+    "macro_r2_log": 0.852973138804524,
+    "model": "Gaussian Process",
+    "n_trials": 500,
+    "params": {
+      "ard": true,
+      "kernel": "matern05",
+      "length_scale": 9763.975438828307,
+      "noise_level": 0.050299429320176496,
+      "with_white": true
+    }
+  },
+  "Gaussian_Process__K45_ablation": {
+    "K": 45,
+    "arm": "nocross",
+    "best_at_trial": 455,
+    "macro_mae": 0.09683742852297517,
+    "macro_r2_log": 0.8226481677804625,
+    "model": "Gaussian Process",
+    "n_trials": 500,
+    "params": {
+      "ard": true,
+      "kernel": "matern15",
+      "length_scale": 146.6346482461262,
+      "noise_level": 0.05939966646961616,
+      "with_white": true
+    }
+  },
+  "K_Neighbors__K25_ablation": {
+    "K": 25,
+    "arm": "nocross",
+    "best_at_trial": 436,
+    "macro_mae": 0.2898184137923172,
+    "macro_r2_log": -0.03147675902302804,
+    "model": "K Neighbors",
+    "n_trials": 500,
+    "params": {
+      "metric": "euclidean",
+      "n_neighbors": 1,
+      "weights": "uniform"
+    }
+  },
+  "K_Neighbors__K45": {
+    "K": 45,
+    "arm": "main",
+    "best_at_trial": 22,
+    "macro_mae": 0.20450599142882087,
+    "macro_r2_log": 0.45231154939283447,
+    "model": "K Neighbors",
+    "n_trials": 500,
+    "params": {
+      "metric": "manhattan",
+      "n_neighbors": 2,
+      "weights": "distance"
+    }
+  },
+  "K_Neighbors__K45_ablation": {
+    "K": 45,
+    "arm": "nocross",
+    "best_at_trial": 300,
+    "macro_mae": 0.33608017989172084,
+    "macro_r2_log": -0.7426203231517281,
+    "model": "K Neighbors",
+    "n_trials": 500,
+    "params": {
+      "metric": "euclidean",
+      "n_neighbors": 1,
+      "weights": "distance"
+    }
+  },
+  "MLP_Regressor__K25_ablation": {
+    "K": 25,
+    "arm": "nocross",
+    "best_at_trial": 227,
+    "macro_mae": 0.10623326791236447,
+    "macro_r2_log": 0.7758665639180244,
+    "model": "MLP Regressor",
+    "n_trials": 500,
+    "params": {
+      "activation": "relu",
+      "alpha": 0.11186611712027844,
+      "arch": "512",
+      "max_iter": 1830,
+      "solver": "lbfgs"
+    }
+  },
+  "MLP_Regressor__K45": {
+    "K": 45,
+    "arm": "main",
+    "best_at_trial": 104,
+    "macro_mae": 0.09890062636846705,
+    "macro_r2_log": 0.8721789826976232,
+    "model": "MLP Regressor",
+    "n_trials": 500,
+    "params": {
+      "activation": "relu",
+      "alpha": 0.012659263601064976,
+      "arch": "512_256",
+      "batch_size": 24,
+      "beta_1": 0.8017794918754027,
+      "beta_2": 0.9910103127609992,
+      "early_stopping": false,
+      "learning_rate_init": 3.739961647097441e-05,
+      "max_iter": 7323,
+      "n_iter_no_change": 36,
+      "solver": "adam"
+    }
+  },
+  "MLP_Regressor__K45_ablation": {
+    "K": 45,
+    "arm": "nocross",
+    "best_at_trial": 104,
+    "macro_mae": 0.11357069338196692,
+    "macro_r2_log": 0.783012875377527,
+    "model": "MLP Regressor",
+    "n_trials": 500,
+    "params": {
+      "activation": "relu",
+      "alpha": 0.046592198269539656,
+      "arch": "1024",
+      "max_iter": 1668,
+      "solver": "lbfgs"
+    }
+  },
+  "Random_Forest__K25_ablation": {
+    "K": 25,
+    "arm": "nocross",
+    "best_at_trial": 448,
+    "macro_mae": 0.21999682551907088,
+    "macro_r2_log": 0.15393411166363702,
+    "model": "Random Forest",
+    "n_trials": 500,
+    "params": {
+      "bootstrap": true,
+      "ccp_alpha": 9.645611860687487e-07,
+      "max_depth": 34,
+      "max_features": 0.7236752633245637,
+      "max_samples": 0.996612331994075,
+      "min_impurity_decrease": 1.529447882155381e-08,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "n_estimators": 200
+    }
+  },
+  "Random_Forest__K45": {
+    "K": 45,
+    "arm": "main",
+    "best_at_trial": 423,
+    "macro_mae": 0.15645281029505892,
+    "macro_r2_log": 0.6908329165542084,
+    "model": "Random Forest",
+    "n_trials": 500,
+    "params": {
+      "bootstrap": false,
+      "ccp_alpha": 2.5460434200887807e-08,
+      "max_depth": 29,
+      "max_features": 0.7142913004139433,
+      "min_impurity_decrease": 3.1476157402390707e-07,
+      "min_samples_leaf": 1,
+      "min_samples_split": 3,
+      "n_estimators": 400
+    }
+  },
+  "Random_Forest__K45_ablation": {
+    "K": 45,
+    "arm": "nocross",
+    "best_at_trial": 239,
+    "macro_mae": 0.22741979413261407,
+    "macro_r2_log": 0.01711343911343411,
+    "model": "Random Forest",
+    "n_trials": 500,
+    "params": {
+      "bootstrap": true,
+      "ccp_alpha": 6.365767388744582e-07,
+      "max_depth": 39,
+      "max_features": 0.7460216338440359,
+      "max_samples": 0.936359175641691,
+      "min_impurity_decrease": 1.8048037633849064e-08,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "n_estimators": 1900
+    }
+  },
+  "Ridge__K25_ablation": {
+    "K": 25,
+    "arm": "nocross",
+    "best_at_trial": 232,
+    "macro_mae": 0.18594507272750843,
+    "macro_r2_log": 0.4676375544983205,
+    "model": "Ridge",
+    "n_trials": 500,
+    "params": {
+      "alpha": 33.54627227948744
+    }
+  },
+  "Ridge__K45": {
+    "K": 45,
+    "arm": "main",
+    "best_at_trial": 482,
+    "macro_mae": 0.14285450453842963,
+    "macro_r2_log": 0.5990593552261397,
+    "model": "Ridge",
+    "n_trials": 500,
+    "params": {
+      "alpha": 5.372629823320971
+    }
+  },
+  "Ridge__K45_ablation": {
+    "K": 45,
+    "arm": "nocross",
+    "best_at_trial": 173,
+    "macro_mae": 0.18891114791350822,
+    "macro_r2_log": 0.40955865981266937,
+    "model": "Ridge",
+    "n_trials": 500,
+    "params": {
+      "alpha": 53.288986988541104
+    }
+  }
+}

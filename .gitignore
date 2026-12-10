@@ -1,0 +1,49 @@
+# Data. The licensed table, the external dataset and the feature cache stay
+# out of the repository.
+data/*
+!data/README.md
+!data/molecules.csv
+cache/
+
+# Results. Only the stored results of stages 3 and 4 are in the repository:
+# feature names, cross-validation scores and hyperparameters. The outputs of
+# stage 5 and of the two scripts hold values for single data points.
+results/*
+!results/hyperparameters.json
+!results/K_final.json
+!results/FEATURES_K_2d.json
+!results/feature_ranking_2d.csv
+!results/K_selection_curve.csv
+!results/K_selection_summary.csv
+!results/ablation/
+results/ablation/*
+!results/ablation/K_final_nocross.json
+!results/ablation/FEATURES_K_nocross.json
+!results/ablation/K_selection_curve_nocross.csv
+!results/ablation/K_selection_summary_nocross.csv
+
+# Fitted models. The Ridge, CatBoost and MLP models are in the repository.
+!results/models/
+results/models/*/*
+!results/models/*/Ridge.joblib
+!results/models/*/CatBoost.joblib
+!results/models/*/MLP_Regressor.joblib
+
+# Figures, drawn by stage 6.
+figures/
+
+# Local copies of earlier runs.
+results_backup/
+figures-backup/
+
+# Python, system and editor files.
+logs/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/

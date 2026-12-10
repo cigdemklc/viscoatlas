@@ -1,0 +1,185 @@
+order,smiles,name,cas_number,chemical_class,cluster,cluster_split,cold_split
+1,CC(C)C,isobutane,75-28-5,alkane,81,test,excluded
+2,CCCCC,pentane,109-66-0,alkane,0,train,train and test
+3,CCCCCC,hexane,110-54-3,alkane,0,train,train and test
+4,CCCC(C)C,2-methylpentane,107-83-5,alkane,48,train,train and test
+5,CCC(C)CC,3-methylpentane,96-14-0,alkane,59,test,train and test
+6,CCC(C)(C)C,"2,2-dimethylbutane",75-83-2,alkane,66,test,train and test
+7,CC(C)C(C)C,"2,3-dimethylbutane",79-29-8,alkane,79,test,train
+8,CCCCCCC,heptane,142-82-5,alkane,0,train,train and test
+9,CCCCC(C)C,2-methylhexane,591-76-4,alkane,3,train,train
+10,CCCC(C)CC,3-methylhexane,589-34-4,alkane,19,test,train
+11,CCC(CC)CC,3-ethylpentane,617-78-7,alkane,54,train,train
+12,CCCC(C)(C)C,"2,2-dimethylpentane",590-35-2,alkane,50,test,train
+13,CCC(C)C(C)C,"2,3-dimethylpentane",565-59-3,alkane,61,test,train
+14,CC(C)CC(C)C,"2,4-dimethylpentane",108-08-7,alkane,76,test,train
+15,CCC(C)(C)CC,"3,3-dimethylpentane",562-49-2,alkane,64,test,train
+16,CC(C)C(C)(C)C,"2,2,3-trimethylbutane",464-06-2,alkane,80,train,train
+17,CCCCCCCC,octane,111-65-9,alkane,0,train,train and test
+18,CCCCCC(C)C,2-methylheptane,592-27-8,alkane,3,train,train
+19,CCCCC(C)CC,3-methylheptane,589-81-1,alkane,4,train,train
+20,CCCC(C)CCC,4-methylheptane,589-53-7,alkane,19,test,train
+21,CCCC(CC)CC,3-ethylhexane,619-99-8,alkane,45,test,train
+22,CCCCC(C)(C)C,"2,2-dimethylhexane",590-73-8,alkane,44,train,train
+23,CCCC(C)C(C)C,"2,3-dimethylhexane",584-94-1,alkane,46,test,train
+24,CC(C)CCC(C)C,"2,5-dimethylhexane",592-13-2,alkane,75,train,train
+25,CCCC(C)(C)CC,"3,3-dimethylhexane",563-16-6,alkane,49,test,train
+26,CCC(C)C(C)CC,"3,4-dimethylhexane",583-48-2,alkane,60,train,train
+27,CCC(C)(CC)CC,3-ethyl-3-methylpentane,1067-08-9,alkane,63,train,train
+28,CCC(C)C(C)(C)C,"2,2,3-trimethylpentane",564-02-3,alkane,62,test,train
+29,CC(C)CC(C)(C)C,"2,2,4-trimethylpentane",540-84-1,alkane,77,train,train and test
+30,CCC(C)(C)C(C)C,"2,3,3-trimethylpentane",560-21-4,alkane,65,test,train
+31,CC(C)C(C)C(C)C,"2,3,4-trimethylpentane",565-75-3,alkane,78,train,train
+32,CCC(C)CC(C)(C)CC,"3,3,5-trimethylheptane",7154-80-5,alkane,57,test,train
+33,CCCCCCCCCC,decane,124-18-5,alkane,0,train,train and test
+34,CC1CCCC2CCCCC12,2-methylbicyclo[4.4.0]decane,2958-75-0,cycloalkane,69,train,train and test
+35,CCC1CCCC2CCCCC12,2-ethylbicyclo[4.4.0]decane,1008-17-9,cycloalkane,52,train,train
+36,CCCCCCCCCCC,undecane,1120-21-4,alkane,0,train,train
+37,CCCCCCCCCCCC,dodecane,112-40-3,alkane,0,train,train and test
+38,CCCCCCCCCCCCC,tridecane,629-50-5,alkane,0,train,train and test
+39,CCCCCCCCCCCCCC,tetradecane,629-59-4,alkane,0,train,train
+40,CCCCCCCCCCCCCCC,pentadecane,629-62-9,alkane,0,train,train
+41,CCCCCCCCCCCCCCCC,hexadecane,544-76-3,alkane,0,train,train
+42,CCCCCCCCCCCCCCCCC,heptadecane,629-78-7,alkane,0,train,train
+43,CCCCCCCCCCCCCCCCCC,octadecane,593-45-3,alkane,0,train,train
+44,CCCCCCCCCCCCCCCCCCC,nonadecane,629-92-5,alkane,0,train,train
+45,CCCCCCCCCCCCCCCCCCCC,eicosane,112-95-8,alkane,0,train,train
+46,CCCCCCC(C)CC,3-methylnonane,5911-04-6,alkane,4,train,train
+47,CCCCCCCC(C)C,2-methylnonane,871-83-0,alkane,3,train,train
+48,CCCCCC(C)CCC,4-methylnonane,17301-94-9,alkane,17,train,train
+49,CCCCC(C)CCCC,5-methylnonane,15869-85-9,alkane,4,train,train
+50,CCCCCCC(C)C,2-methyloctane,3221-61-2,alkane,3,train,train
+51,CCCCC(CC)CC,3-ethylheptane,15869-80-4,alkane,43,train,train
+52,CCCCCCCC(C)CC,3-methyldecane,13151-34-3,alkane,4,train,train
+53,CCCCCCCCCC(C)CC,3-methyldodecane,17312-57-1,alkane,4,train,train
+54,CCCCCCCCCCC(C)CC,3-methyltridecane,6418-41-3,alkane,4,train,train
+55,CCCCCCCCC(C)CC,3-methylundecane,1002-43-3,alkane,4,train,train
+56,C1CCCC1,cyclopentane,287-92-3,cycloalkane,8,train,train
+57,CC1CCCC1,methylcyclopentane,96-37-7,cycloalkane,20,test,train and test
+58,CCC1CCCC1,ethylcyclopentane,1640-89-7,cycloalkane,11,train,train and test
+59,C[C@@H]1CCC[C@@H]1C,"cis-1,2-dimethylcyclopentane",1192-18-3,cycloalkane,9,test,train
+60,C[C@@H]1CCC[C@H]1C,"trans-1,2-dimethylcyclopentane",822-50-4,cycloalkane,9,test,train
+61,CCCC1CCCC1,propylcyclopentane,2040-96-2,cycloalkane,18,train,train and test
+62,CC(C)C1CCCC1,isopropylcyclopentane,3875-51-2,cycloalkane,22,train,train
+63,CC1CCC(C)(C)C1,"1,1,3-trimethylcyclopentane",4516-69-2,cycloalkane,70,test,train
+64,CCCCC1CCCC1,butylcyclopentane,2040-95-1,cycloalkane,7,train,train
+65,CCCCCCCCC(C)C,2-methyldecane,6975-98-0,alkane,3,train,train
+66,CCCCCCCCCC(C)C,2-methylundecane,7045-71-8,alkane,3,train,train
+67,CCCCCCCCCCC(C)C,2-methyldodecane,1560-97-0,alkane,3,train,train
+68,CCCCCCCCCCCC(C)C,2-methyltridecane,1560-96-9,alkane,3,train,train
+69,C1CCCCC1,cyclohexane,110-82-7,cycloalkane,8,train,train
+70,CC1CCCCC1,methylcyclohexane,108-87-2,cycloalkane,20,test,train and test
+71,CCC1CCCCC1,ethylcyclohexane,1678-91-7,cycloalkane,11,train,train and test
+72,C[C@@H]1CCCC[C@@H]1C,"cis-1,2-dimethylcyclohexane",2207-01-4,cycloalkane,9,test,train
+73,C[C@@H]1CCCC[C@H]1C,"trans-1,2-dimethylcyclohexane",6876-23-9,cycloalkane,9,test,train
+74,C[C@@H]1CCC[C@H](C)C1,"cis-1,3-dimethylcyclohexane",638-04-0,cycloalkane,16,train,train
+75,C[C@@H]1CCC[C@@H](C)C1,"trans-1,3-dimethylcyclohexane",2207-03-6,cycloalkane,16,train,train
+76,C[C@H]1CC[C@@H](C)CC1,"cis-1,4-dimethylcyclohexane",624-29-3,cycloalkane,15,train,train
+77,C[C@H]1CC[C@H](C)CC1,"trans-1,4-dimethylcyclohexane",2207-04-7,cycloalkane,15,train,train
+78,C[C@H]1C[C@H](C)C[C@@H](C)C1,"1-trans-3,5-trimethylcyclohexane",1795-26-2,cycloalkane,36,train,train
+79,CCCC1CCCCC1,propylcyclohexane,1678-92-8,cycloalkane,7,train,train and test
+80,CC(C)C1CCCCC1,(1-methyl ethyl)cyclohexane,696-29-7,cycloalkane,22,train,train
+81,CCCCC1CCCCC1,butylcyclohexane,1678-93-9,cycloalkane,7,train,train and test
+82,C1CC[C@H]2CCCC[C@H]2C1,cis-decahydronaphthalene,493-01-6,cycloalkane,12,train,train and test
+83,C1CC[C@H]2CCCC[C@@H]2C1,trans-decahydronaphthalene,493-02-7,cycloalkane,12,train,train and test
+84,C1CCC(C2CCCCC2)CC1,bicyclohexyl,92-51-3,cycloalkane,12,train,train
+85,CCC1(CC)CCCCC1,"1,1-diethylcyclohexane",78-01-3,cycloalkane,53,train,train and test
+86,C1CCCCCC1,cycloheptane,291-64-5,cycloalkane,8,train,train
+87,C1CCCCCCC1,cyclooctane,292-64-8,cycloalkane,8,train,train
+88,CCC1CCC(CC)CC1,"trans-1,4-diethylcyclohexane",13990-93-7,cycloalkane,11,train,train
+89,CCCCC(C)C(C)C,"2,3-dimethylheptane",3074-71-3,alkane,6,test,train
+90,CCCCCCC(C)C(C)C,"2,3-dimethylnonane",2884-06-2,alkane,6,test,train
+91,CCCCCCCC(C)C(C)C,"2,3-dimethyldecane",17312-44-6,alkane,6,test,train
+92,CCCCCCCCC(C)C(C)C,"2,3-dimethylundecane",17312-77-5,alkane,6,test,train
+93,CCCCCCCCCC(C)C(C)C,"2,3-dimethyldodecane",6117-98-2,alkane,6,test,train
+94,CCC(C)CCCC(C)CCCC(C)C,"2,6,10-trimethyldodecane",3891-98-3,alkane,56,test,train
+95,C1CCCCCCCCC1,cyclodecane,293-96-9,cycloalkane,8,train,train
+96,CCCCCC1CCCC1,pentylcyclopentane,3741-00-2,cycloalkane,7,train,train
+97,CCCCCCC1CCCC1,hexylcyclopentane,4457-00-5,cycloalkane,7,train,train and test
+98,CCCC(C)C(C)(C)C,"2,2,3-trimethylhexane",16747-25-4,alkane,47,test,train
+99,CCC(C)CC(C)(C)C,"2,2,4-trimethylhexane",16747-26-5,alkane,58,test,train
+100,C/C=C\CC,cis-2-pentene,627-20-3,alkene,23,test,train
+101,C/C=C/CC,trans-2-pentene,646-04-8,alkene,23,test,train
+102,CC=C(C)C,2-methyl-2-butene,513-35-9,alkene,67,train,train
+103,C=CCCCC,1-hexene,592-41-6,alkene,1,train,train
+104,C=C(C)CCC,2-methyl-1-pentene,763-29-1,alkene,89,train,train
+105,C=CCCCCC,1-heptene,592-76-7,alkene,1,train,train
+106,C=CCCCCCC,1-octene,111-66-0,alkene,1,train,train
+107,C/C=C/CCCCC,trans-2-octene,13389-42-9,alkene,95,train,train
+108,CC1=CCCCC1,1-methylcyclohexene,591-49-1,cycloalkene,21,test,train
+109,C=CCCCCC=C,"octa-1,7-diene",3710-30-3,alkene,84,train,train
+110,C=C(CC)CCCC,2-ethyl-1-hexene,1632-16-2,alkene,87,test,train
+111,C=CCCCCCCCC,1-decene,872-05-9,alkene,1,train,train
+112,C=CCCCCCCCCC,1-undecene,821-95-4,alkene,1,train,train
+113,C=CCCCCCCCCCC,1-dodecene,112-41-4,alkene,1,train,train
+114,C=CCCCCCCCCCCC,1-tridecene,2437-56-1,alkene,1,train,train
+115,C=CCCCCCCCCCCCC,1-tetradecene,1120-36-1,alkene,1,train,train
+116,C=CCCCCCCCCCCCCC,1-pentadecene,13360-61-7,alkene,1,train,train
+117,C=CCCCCCCCCCCCCCC,1-hexadecene,629-73-2,alkene,1,train,train
+118,C=CCCCCCCCCCCCCCCCC,1-octadecene,112-88-9,alkene,1,train,train
+119,C1=CCCC1,cyclopentene,142-29-0,cycloalkene,10,train,train
+120,C1=CCCCC1,cyclohexene,110-83-8,cycloalkene,10,train,train
+121,C1=CCCCCC1,cycloheptene,628-92-2,cycloalkene,10,train,train
+122,C1=CCCCCCC1,cyclooctene,931-88-4,cycloalkene,10,train,train
+123,C=CCCCCCCCCCCCCCCC,1-heptadecene,6765-39-5,alkene,1,train,train
+124,C=CCCCCCCCCCCCCCCCCC,1-nonadecene,18435-45-5,alkene,1,train,train
+125,C=CCCCCCCCCCCCCCCCCCC,eicosene,3452-07-1,alkene,1,train,train
+126,CC1=CCCC1,1-methylcyclopentene,693-89-0,cycloalkene,21,test,train
+127,C=CC=C,"1,3-butadiene",106-99-0,alkene,85,train,excluded
+128,C=CC(=C)C,isoprene,78-79-5,alkene,86,test,train
+129,C1=CCC=C1,cyclopentadiene,542-92-7,cycloalkene,93,test,train
+130,C=C(C)C(=C)C,"2,3-dimethyl-1,3-butadiene",513-81-5,alkene,90,train,train
+131,C1=CCCC=C1,"1,3-cyclohexadiene",592-57-4,cycloalkene,92,train,train
+132,C1=CC=CC=CC=C1,"cyclooct-1,3,5,7-tetraene",629-20-9,cycloalkene,94,train,train
+133,c1ccccc1,benzene,71-43-2,aromatic,24,train,train
+134,Cc1ccccc1,toluene,108-88-3,aromatic,29,train,train and test
+135,CCc1ccccc1,ethylbenzene,100-41-4,aromatic,37,train,train and test
+136,Cc1ccccc1C,"1,2-dimethylbenzene",95-47-6,aromatic,28,train,train and test
+137,Cc1cccc(C)c1,"1,3-dimethylbenzene",108-38-3,aromatic,31,test,train and test
+138,Cc1ccc(C)cc1,"1,4-dimethylbenzene",106-42-3,aromatic,33,train,train
+139,CCCc1ccccc1,propylbenzene,103-65-1,aromatic,2,train,train and test
+140,CC(C)c1ccccc1,isopropylbenzene,98-82-8,aromatic,71,train,train and test
+141,CCc1ccc(C)cc1,p-ethyltoluene,622-96-8,aromatic,40,train,train
+142,Cc1ccc(C)c(C)c1,"1,2,4-trimethylbenzene",95-63-6,aromatic,34,train,train
+143,Cc1cc(C)cc(C)c1,mesitylene,108-67-8,aromatic,35,test,train
+144,CCCCc1ccccc1,butylbenzene,104-51-8,aromatic,2,train,train and test
+145,CCC(C)c1ccccc1,sec-butylbenzene,135-98-8,aromatic,55,train,train and test
+146,Cc1ccc(C(C)C)cc1,p-cymene,99-87-6,aromatic,14,train,train
+147,CC(C)(C)c1ccc(C(C)(C)C)cc1,"1,4-di-tert-butylbenzene",1012-72-2,aromatic,82,test,train
+148,CC(C)c1cc(C(C)C)cc(C(C)C)c1,"1,3,5-tris(methylethyl)benzene",717-74-8,aromatic,73,train,train
+149,CC(C)c1cc(C(C)C)c(C(C)C)cc1C(C)C,"1,2,4,5-tetrakis(methyl ethyl)benzene",635-11-0,aromatic,74,test,train
+150,CC(C)c1cccc(C(C)C)c1,"1,3-bis(methylethyl)benzene",99-62-7,aromatic,72,test,train and test
+151,CC(C)c1ccc(C(C)C)cc1,"1,4-bis(methylethyl)benzene",100-18-5,aromatic,14,train,train
+152,CCCCCCCc1ccccc1,1-heptylbenzene,1078-71-3,aromatic,2,train,train and test
+153,CCCCCCCCCCc1ccccc1,decylbenzene,104-72-3,aromatic,2,train,train and test
+154,CCc1c(CC)c(CC)c(CC)c(CC)c1CC,hexaethylbenzene,604-88-6,aromatic,41,train,train
+155,c1ccc(C2CCCCC2)cc1,cyclohexylbenzene,827-52-1,aromatic,27,test,train
+156,CCCCCc1ccccc1,n-pentylbenzene,538-68-1,aromatic,2,train,train and test
+157,CCCCCCc1ccccc1,hexylbenzene,1077-16-3,aromatic,2,train,train and test
+158,CCCCCCCCc1ccccc1,1-octylbenzene,2189-60-8,aromatic,2,train,train and test
+159,CCCCCCCCCc1ccccc1,n-nonylbenzene,1081-77-2,aromatic,2,train,train and test
+160,CCCCCCCCCCCc1ccccc1,n-undecylbenzene,6742-54-7,aromatic,2,train,train and test
+161,CCCCCCCCCCCCCc1ccccc1,tridecylbenzene,123-02-4,aromatic,2,train,train
+162,CCCCCCCCCCCCCCc1ccccc1,tetradecylbenzene,1459-10-5,aromatic,2,train,train
+163,CCCCCCCCCCCCc1ccccc1,dodecylbenzene,123-01-3,aromatic,2,train,train
+164,CCCc1ccccc1C,1-methyl-2-propylbenzene,1074-17-5,aromatic,42,test,train
+165,C=Cc1ccccc1,phenylethene,100-42-5,aromatic,83,train,train
+166,C=C(C)c1ccccc1,alpha-methylstyrene,98-83-9,aromatic,88,train,train
+167,C#Cc1ccccc1,ethynylbenzene,536-74-3,aromatic,96,train,train
+168,Cc1cccc2ccccc12,1-methylnaphthalene,90-12-0,aromatic,30,test,train
+169,Cc1ccc2ccccc2c1,2-methylnaphthalene,91-57-6,aromatic,32,train,train
+170,CCc1cccc2ccccc12,1-ethylnaphthalene,1127-76-0,aromatic,38,train,train
+171,c1ccc2c(c1)CCCC2,"1,2,3,4-tetrahydronaphthalene",119-64-2,aromatic,13,test,train
+172,CCCCCCCCCCc1cccc2ccccc12,1-decylnaphthalene,26438-27-7,aromatic,5,test,train
+173,CCCCc1cccc2ccccc12,1-butyl naphthalene,1634-09-9,aromatic,5,test,train
+174,CCCCCCc1cccc2ccccc12,n-hexylnaphthalene,2876-53-1,aromatic,5,test,train
+175,CCCc1cccc2ccccc12,1-propylnaphthalene,2765-18-6,aromatic,5,test,train
+176,CCc1ccc2ccccc2c1,2-ethylnaphthalene,939-27-5,aromatic,39,train,train
+177,C1=Cc2ccccc2C1,indene,95-13-6,aromatic,91,train,train
+178,c1ccc2cc3ccccc3cc2c1,anthracene,120-12-7,aromatic,25,train,train
+179,c1ccc2c(c1)ccc1ccccc12,phenanthrene,85-01-8,aromatic,26,train,train
+180,c1ccc2c(c1)CCC2,indan,496-11-7,aromatic,13,test,train
+181,CC1CCCc2ccccc21,"1-methyl-1,2,3,4-tetrahydronaphthalene",1559-81-5,aromatic,68,train,train
+182,CCC1CCCc2ccccc21,"1-ethyl-1,2,3,4-tetrahydronaphthalenes",13556-58-6,aromatic,51,test,train
+183,CC(C)CCCCC(C)C,"2,7-dimethyloctane",1072-16-8,alkane,3,train,train
+184,CCCCCc1cccc2ccccc12,1-pentylnaphthalene,86-89-5,aromatic,5,test,train

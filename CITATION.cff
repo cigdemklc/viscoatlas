@@ -1,0 +1,46 @@
+# Citation of the code. GitHub shows it as "Cite this repository". When the
+# paper is published, add its journal, year, volume, pages and DOI to
+# `preferred-citation`, and the DOI of the archived release as `doi`.
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "ViscoAtlas"
+abstract: >-
+  Code for the evaluation of six regression models for the temperature-dependent
+  dynamic viscosity of pure hydrocarbons. The models use molecular descriptors,
+  temperature variables and descriptor-temperature products, and are evaluated
+  on three test sets: a random split, a cold split that tests on data points
+  below 273.15 K, and a cluster split that withholds whole Butina clusters of
+  molecules. A product-free comparison repeats the evaluation without the
+  products.
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: "Kilic"
+    given-names: "Cigdem"
+    affiliation: "Aalto University"
+repository-code: "https://github.com/cigdemklc/viscoatlas"
+keywords:
+  - QSPR
+  - viscosity
+  - hydrocarbons
+  - machine learning
+  - cheminformatics
+  - extrapolation
+preferred-citation:
+  type: article
+  title: "Evaluating Physics-Motivated Machine Learning for Hydrocarbon Viscosity: Low-Temperature Extrapolation and Molecular Generalization"
+  authors:
+    - family-names: "Kilic"
+      given-names: "Cigdem"
+    - family-names: "Bhattacharya"
+      given-names: "Atmadeep"
+    - family-names: "Santasalo-Aarnio"
+      given-names: "Annukka"
+    - family-names: "Kroyan"
+      given-names: "Yuri"
+    - family-names: "Sandberg"
+      given-names: "Kati"
+    - family-names: "Kaario"
+      given-names: "Ossi"
+  status: in-preparation

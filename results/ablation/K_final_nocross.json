@@ -1,0 +1,27 @@
+{
+  "K_final": 25,
+  "rule": "1SE",
+  "panel": [
+    "Ridge",
+    "K Neighbors",
+    "Random Forest",
+    "CatBoost",
+    "Gaussian Process",
+    "MLP Regressor"
+  ],
+  "best_K": 25,
+  "best_mean": 1.1006849562852734,
+  "threshold": 1.111041350673972,
+  "K_evaluated": [
+    10,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    70,
+    100
+  ]
+}
